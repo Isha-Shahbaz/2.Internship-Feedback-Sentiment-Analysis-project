@@ -1,0 +1,361 @@
+feedback_id,feedback_text,sentiment
+FB-0161,My questions were ignored and I felt poor.,Negative
+FB-0275,The mentor met with me Wednesday to discuss my tasks.,Neutral
+FB-0128,The internship experience was unmanageable; I felt unsupported.,Negative
+FB-0127,The onboarding process was confusing and poorly explained.,Negative
+FB-0132,Tasks were unclear and the workload was confusing.,Negative
+FB-0137,The team communication was poor and important information was missing.,Negative
+FB-0030,The mentor was excellent and helped me whenever I needed support.,Positive
+FB-0230,The tools and resources were unfair and difficult to use.,Negative
+FB-0060,The internship experience was helpful; I felt welcomed by the team.,Positive
+FB-0159,The tools and resources were inadequate and difficult to use.,Negative
+FB-0088,I received helpful feedback that helped me improve.,Positive
+FB-0294,The mentor met with me Thursday to discuss my tasks.,Neutral
+FB-0310,My assigned task involved a presentation.,Neutral
+FB-0241,I worked on documentation during this week of the internship.,Neutral
+FB-0121,I received negative feedback that did not help me improve.,Negative
+FB-0019,The tools and resources were valuable and easy to use.,Positive
+FB-0083,The internship experience was positive; I felt welcomed by the team.,Positive
+FB-0210,The tools and resources were poor and difficult to use.,Negative
+FB-0228,My questions were ignored and I felt confusing.,Negative
+FB-0252,The team discussed the project plan on Friday.,Neutral
+FB-0152,The team communication was unhelpful and important information was missing.,Negative
+FB-0036,I liked the training sessions and learned many useful skills.,Positive
+FB-0059,The internship experience was manageable; I felt welcomed by the team.,Positive
+FB-0261,The feedback meeting was scheduled for Tuesday.,Neutral
+FB-0317,I worked on testing software during this week of the internship.,Neutral
+FB-0235,The team communication was stressful and important information was missing.,Negative
+FB-0043,I had a clear experience working with this organization.,Positive
+FB-0174,The internship experience was inadequate; I felt unsupported.,Negative
+FB-0216,The onboarding process was stressful and poorly explained.,Negative
+FB-0258,The work arrangement was flexible.,Neutral
+FB-0086,I had a manageable experience working with this organization.,Positive
+FB-0244,The feedback meeting was scheduled for Monday.,Neutral
+FB-0236,My questions were ignored and I felt unhelpful.,Negative
+FB-0254,The feedback meeting was scheduled for Friday.,Neutral
+FB-0323,The mentor met with me Thursday to discuss my tasks.,Neutral
+FB-0296,The feedback meeting was scheduled for this morning.,Neutral
+FB-0226,The team communication was confusing and important information was missing.,Negative
+FB-0149,The tools and resources were negative and difficult to use.,Negative
+FB-0039,My questions were answered quickly and I felt constructive.,Positive
+FB-0342,I submitted 3 tasks and received a review.,Neutral
+FB-0307,The team discussed the project plan on Friday.,Neutral
+FB-0214,The internship experience was confusing; I felt unsupported.,Negative
+FB-0348,The feedback meeting was scheduled for last week.,Neutral
+FB-0089,The team was helpful and communication was clear.,Positive
+FB-0215,The onboarding process was confusing and poorly explained.,Negative
+FB-0009,I received constructive feedback that helped me improve.,Positive
+FB-0110,The team was valuable and communication was clear.,Positive
+FB-0290,The work arrangement was remote.,Neutral
+FB-0352,The work arrangement was flexible.,Neutral
+FB-0038,My questions were answered quickly and I felt helpful.,Positive
+FB-0286,The work arrangement was hybrid.,Neutral
+FB-0240,The tools and resources were disorganized and difficult to use.,Negative
+FB-0289,The mentor met with me Monday to discuss my tasks.,Neutral
+FB-0330,I used Excel to complete the assigned task.,Neutral
+FB-0309,I used a project tracker to complete the assigned task.,Neutral
+FB-0028,The tools and resources were welcoming and easy to use.,Positive
+FB-0123,The onboarding process was unhelpful and poorly explained.,Negative
+FB-0171,Tasks were unclear and the workload was confusing.,Negative
+FB-0297,My assigned task involved a design mockup.,Neutral
+FB-0173,I received negative feedback that did not help me improve.,Negative
+FB-0311,My assigned task involved a website.,Neutral
+FB-0169,My questions were ignored and I felt unmanageable.,Negative
+FB-0189,I was disappointed by the training because it was confusing and poorly organized.,Negative
+FB-0091,The onboarding process was constructive and well organized.,Positive
+FB-0067,The mentor was positive and helped me whenever I needed support.,Positive
+FB-0271,The internship schedule was weekly.,Neutral
+FB-0225,The mentor was inadequate and I could not get help when I needed it.,Negative
+FB-0288,The internship schedule was office-based.,Neutral
+FB-0166,The tools and resources were stressful and difficult to use.,Negative
+FB-0094,I received helpful feedback that helped me improve.,Positive
+FB-0187,My questions were ignored and I felt frustrating.,Negative
+FB-0066,The mentor was clear and helped me whenever I needed support.,Positive
+FB-0249,The feedback meeting was scheduled for Tuesday.,Neutral
+FB-0151,The internship experience was stressful; I felt unsupported.,Negative
+FB-0224,The team communication was confusing and important information was missing.,Negative
+FB-0353,The mentor met with me Wednesday to discuss my tasks.,Neutral
+FB-0325,The team discussed the project plan on Tuesday.,Neutral
+FB-0182,The onboarding process was stressful and poorly explained.,Negative
+FB-0170,The internship experience was disorganized; I felt unsupported.,Negative
+FB-0291,I used a code editor to complete the assigned task.,Neutral
+FB-0354,I submitted 4 tasks and received a review.,Neutral
+FB-0093,The internship experience was excellent; I felt welcomed by the team.,Positive
+FB-0168,The internship experience was confusing; I felt unsupported.,Negative
+FB-0248,My assigned task involved documentation.,Neutral
+FB-0273,The internship schedule was hybrid.,Neutral
+FB-0054,The team was positive and communication was clear.,Positive
+FB-0013,I had a manageable experience working with this organization.,Positive
+FB-0314,The training session lasted 1 hours.,Neutral
+FB-0106,I benefited from the training sessions and learned many useful skills.,Positive
+FB-0203,I received frustrating feedback that did not help me improve.,Negative
+FB-0065,I benefited from the training sessions and learned many useful skills.,Positive
+FB-0212,The onboarding process was stressful and poorly explained.,Negative
+FB-0040,Tasks were explained clearly and the workload was welcoming.,Positive
+FB-0096,The mentor was supportive and helped me whenever I needed support.,Positive
+FB-0282,I worked on a website during this week of the internship.,Neutral
+FB-0227,The onboarding process was negative and poorly explained.,Negative
+FB-0154,I was disappointed by the training because it was confusing and poorly organized.,Negative
+FB-0194,The team communication was negative and important information was missing.,Negative
+FB-0005,The mentor was valuable and helped me whenever I needed support.,Positive
+FB-0029,I received manageable feedback that helped me improve.,Positive
+FB-0257,I used Excel to complete the assigned task.,Neutral
+FB-0321,The mentor met with me this morning to discuss my tasks.,Neutral
+FB-0351,I worked on a website during this week of the internship.,Neutral
+FB-0360,The internship schedule was remote.,Neutral
+FB-0103,The tools and resources were manageable and easy to use.,Positive
+FB-0219,Tasks were unclear and the workload was disorganized.,Negative
+FB-0336,The work arrangement was flexible.,Neutral
+FB-0115,The tools and resources were clear and easy to use.,Positive
+FB-0208,The onboarding process was disorganized and poorly explained.,Negative
+FB-0196,I received poor feedback that did not help me improve.,Negative
+FB-0014,The internship experience was constructive; I felt welcomed by the team.,Positive
+FB-0076,The tools and resources were manageable and easy to use.,Positive
+FB-0204,I received unhelpful feedback that did not help me improve.,Negative
+FB-0099,The internship experience was organized; I felt welcomed by the team.,Positive
+FB-0007,My questions were answered quickly and I felt supportive.,Positive
+FB-0263,The mentor met with me Thursday to discuss my tasks.,Neutral
+FB-0144,The mentor was unfair and I could not get help when I needed it.,Negative
+FB-0260,The internship schedule was weekly.,Neutral
+FB-0017,I benefited from the training sessions and learned many useful skills.,Positive
+FB-0234,The tools and resources were confusing and difficult to use.,Negative
+FB-0041,My questions were answered quickly and I felt supportive.,Positive
+FB-0167,The internship experience was frustrating; I felt unsupported.,Negative
+FB-0303,I worked on a website during this week of the internship.,Neutral
+FB-0346,The training session lasted 4 hours.,Neutral
+FB-0316,The team discussed the project plan on Wednesday.,Neutral
+FB-0114,The internship experience was welcoming; I felt welcomed by the team.,Positive
+FB-0008,The internship experience was clear; I felt welcomed by the team.,Positive
+FB-0292,The mentor met with me Friday to discuss my tasks.,Neutral
+FB-0001,I enjoyed the training sessions and learned many useful skills.,Positive
+FB-0002,Tasks were explained clearly and the workload was valuable.,Positive
+FB-0281,I worked on a design mockup during this week of the internship.,Neutral
+FB-0259,I submitted 2 tasks and received a review.,Neutral
+FB-0272,The mentor met with me Wednesday to discuss my tasks.,Neutral
+FB-0280,The training session lasted 6 hours.,Neutral
+FB-0191,The onboarding process was inadequate and poorly explained.,Negative
+FB-0250,The team discussed the project plan on Thursday.,Neutral
+FB-0335,The training session lasted 3 hours.,Neutral
+FB-0139,Deadlines were unrealistic and the work felt unhelpful.,Negative
+FB-0195,My questions were ignored and I felt unmanageable.,Negative
+FB-0033,My questions were answered quickly and I felt positive.,Positive
+FB-0199,The tools and resources were unhelpful and difficult to use.,Negative
+FB-0020,The onboarding process was positive and well organized.,Positive
+FB-0319,I worked on a design mockup during this week of the internship.,Neutral
+FB-0192,I struggled with the training because it was confusing and poorly organized.,Negative
+FB-0163,I disliked the training because it was confusing and poorly organized.,Negative
+FB-0124,The internship experience was stressful; I felt unsupported.,Negative
+FB-0175,I received confusing feedback that did not help me improve.,Negative
+FB-0145,The team communication was inadequate and important information was missing.,Negative
+FB-0044,I enjoyed the training sessions and learned many useful skills.,Positive
+FB-0073,I liked the training sessions and learned many useful skills.,Positive
+FB-0004,I had a organized experience working with this organization.,Positive
+FB-0340,My assigned task involved a website.,Neutral
+FB-0266,I used a spreadsheet to complete the assigned task.,Neutral
+FB-0324,I submitted 5 tasks and received a review.,Neutral
+FB-0205,The team communication was unhelpful and important information was missing.,Negative
+FB-0148,The mentor was unfair and I could not get help when I needed it.,Negative
+FB-0084,I liked the training sessions and learned many useful skills.,Positive
+FB-0339,The team discussed the project plan on last week.,Neutral
+FB-0238,The internship experience was unhelpful; I felt unsupported.,Negative
+FB-0134,The internship experience was stressful; I felt unsupported.,Negative
+FB-0299,My assigned task involved a design mockup.,Neutral
+FB-0298,The work arrangement was remote.,Neutral
+FB-0072,The tools and resources were positive and easy to use.,Positive
+FB-0031,The onboarding process was organized and well organized.,Positive
+FB-0179,The tools and resources were disorganized and difficult to use.,Negative
+FB-0108,The onboarding process was constructive and well organized.,Positive
+FB-0081,The internship experience was welcoming; I felt welcomed by the team.,Positive
+FB-0308,I used a project tracker to complete the assigned task.,Neutral
+FB-0279,The internship schedule was weekly.,Neutral
+FB-0135,The mentor was confusing and I could not get help when I needed it.,Negative
+FB-0359,The training session lasted 5 hours.,Neutral
+FB-0329,The work arrangement was remote.,Neutral
+FB-0087,The onboarding process was excellent and well organized.,Positive
+FB-0119,The mentor was supportive and helped me whenever I needed support.,Positive
+FB-0237,I was disappointed by the training because it was confusing and poorly organized.,Negative
+FB-0012,I received organized feedback that helped me improve.,Positive
+FB-0301,My assigned task involved a research task.,Neutral
+FB-0024,The team was organized and communication was clear.,Positive
+FB-0178,I received unfair feedback that did not help me improve.,Negative
+FB-0268,The training session lasted 1 hours.,Neutral
+FB-0071,The team was welcoming and communication was clear.,Positive
+FB-0337,The team discussed the project plan on last week.,Neutral
+FB-0117,The onboarding process was supportive and well organized.,Positive
+FB-0120,The onboarding process was organized and well organized.,Positive
+FB-0105,I received constructive feedback that helped me improve.,Positive
+FB-0160,I found difficult the training because it was confusing and poorly organized.,Negative
+FB-0080,The mentor was helpful and helped me whenever I needed support.,Positive
+FB-0058,The mentor was positive and helped me whenever I needed support.,Positive
+FB-0345,I used a code editor to complete the assigned task.,Neutral
+FB-0057,The internship experience was constructive; I felt welcomed by the team.,Positive
+FB-0232,Tasks were unclear and the workload was stressful.,Negative
+FB-0255,The feedback meeting was scheduled for Friday.,Neutral
+FB-0270,I submitted 1 tasks and received a review.,Neutral
+FB-0048,The team was positive and communication was clear.,Positive
+FB-0069,The mentor was excellent and helped me whenever I needed support.,Positive
+FB-0201,My questions were ignored and I felt negative.,Negative
+FB-0050,I had a positive experience working with this organization.,Positive
+FB-0221,My questions were ignored and I felt confusing.,Negative
+FB-0141,The onboarding process was poor and poorly explained.,Negative
+FB-0085,The onboarding process was valuable and well organized.,Positive
+FB-0318,The internship schedule was office-based.,Neutral
+FB-0188,The mentor was unhelpful and I could not get help when I needed it.,Negative
+FB-0265,The team discussed the project plan on Wednesday.,Neutral
+FB-0264,I used a design tool to complete the assigned task.,Neutral
+FB-0082,The mentor was constructive and helped me whenever I needed support.,Positive
+FB-0198,I was disappointed by the training because it was confusing and poorly organized.,Negative
+FB-0312,The internship schedule was weekly.,Neutral
+FB-0126,My questions were ignored and I felt unhelpful.,Negative
+FB-0181,The internship experience was poor; I felt unsupported.,Negative
+FB-0197,The onboarding process was unfair and poorly explained.,Negative
+FB-0338,The work arrangement was office-based.,Neutral
+FB-0313,My assigned task involved a design mockup.,Neutral
+FB-0247,I used a spreadsheet to complete the assigned task.,Neutral
+FB-0140,The tools and resources were stressful and difficult to use.,Negative
+FB-0156,Deadlines were unrealistic and the work felt unfair.,Negative
+FB-0056,The tools and resources were helpful and easy to use.,Positive
+FB-0095,The tools and resources were manageable and easy to use.,Positive
+FB-0218,The mentor was frustrating and I could not get help when I needed it.,Negative
+FB-0347,The training session lasted 1 hours.,Neutral
+FB-0102,I liked the training sessions and learned many useful skills.,Positive
+FB-0023,I had a welcoming experience working with this organization.,Positive
+FB-0052,The team was valuable and communication was clear.,Positive
+FB-0229,The mentor was confusing and I could not get help when I needed it.,Negative
+FB-0295,The team discussed the project plan on Thursday.,Neutral
+FB-0112,The onboarding process was constructive and well organized.,Positive
+FB-0293,I submitted 4 tasks and received a review.,Neutral
+FB-0109,The onboarding process was supportive and well organized.,Positive
+FB-0074,The team was constructive and communication was clear.,Positive
+FB-0111,I appreciated the training sessions and learned many useful skills.,Positive
+FB-0193,The onboarding process was unhelpful and poorly explained.,Negative
+FB-0079,I appreciated the training sessions and learned many useful skills.,Positive
+FB-0046,The team was supportive and communication was clear.,Positive
+FB-0327,The team discussed the project plan on last week.,Neutral
+FB-0155,Tasks were unclear and the workload was stressful.,Negative
+FB-0180,The onboarding process was negative and poorly explained.,Negative
+FB-0051,I appreciated the training sessions and learned many useful skills.,Positive
+FB-0209,Tasks were unclear and the workload was unfair.,Negative
+FB-0343,The internship schedule was remote.,Neutral
+FB-0165,Tasks were unclear and the workload was confusing.,Negative
+FB-0206,The internship experience was inadequate; I felt unsupported.,Negative
+FB-0231,The onboarding process was unhelpful and poorly explained.,Negative
+FB-0101,I had a organized experience working with this organization.,Positive
+FB-0045,The onboarding process was manageable and well organized.,Positive
+FB-0090,The internship experience was excellent; I felt welcomed by the team.,Positive
+FB-0122,Deadlines were unrealistic and the work felt poor.,Negative
+FB-0262,The training session lasted 4 hours.,Neutral
+FB-0190,The mentor was unmanageable and I could not get help when I needed it.,Negative
+FB-0010,The tools and resources were positive and easy to use.,Positive
+FB-0284,The team discussed the project plan on Tuesday.,Neutral
+FB-0003,I had a positive experience working with this organization.,Positive
+FB-0358,I submitted 2 tasks and received a review.,Neutral
+FB-0245,The team discussed the project plan on this morning.,Neutral
+FB-0118,I received excellent feedback that helped me improve.,Positive
+FB-0055,The tools and resources were supportive and easy to use.,Positive
+FB-0287,The mentor met with me this morning to discuss my tasks.,Neutral
+FB-0143,The onboarding process was inadequate and poorly explained.,Negative
+FB-0322,The feedback meeting was scheduled for Monday.,Neutral
+FB-0333,I used a design tool to complete the assigned task.,Neutral
+FB-0217,I struggled with the training because it was confusing and poorly organized.,Negative
+FB-0125,The mentor was unhelpful and I could not get help when I needed it.,Negative
+FB-0061,My questions were answered quickly and I felt valuable.,Positive
+FB-0136,I received negative feedback that did not help me improve.,Negative
+FB-0063,The tools and resources were valuable and easy to use.,Positive
+FB-0183,The tools and resources were negative and difficult to use.,Negative
+FB-0355,I worked on a research task during this week of the internship.,Neutral
+FB-0276,The training session lasted 6 hours.,Neutral
+FB-0331,I used a project tracker to complete the assigned task.,Neutral
+FB-0075,I received organized feedback that helped me improve.,Positive
+FB-0356,The internship schedule was office-based.,Neutral
+FB-0021,I had a clear experience working with this organization.,Positive
+FB-0027,I received positive feedback that helped me improve.,Positive
+FB-0239,The onboarding process was unmanageable and poorly explained.,Negative
+FB-0222,The internship experience was disorganized; I felt unsupported.,Negative
+FB-0011,The internship experience was helpful; I felt welcomed by the team.,Positive
+FB-0042,The mentor was organized and helped me whenever I needed support.,Positive
+FB-0207,Tasks were unclear and the workload was negative.,Negative
+FB-0334,The internship schedule was flexible.,Neutral
+FB-0269,The internship schedule was remote.,Neutral
+FB-0131,The onboarding process was frustrating and poorly explained.,Negative
+FB-0278,The team discussed the project plan on Tuesday.,Neutral
+FB-0300,The internship schedule was flexible.,Neutral
+FB-0349,The team discussed the project plan on Friday.,Neutral
+FB-0176,Tasks were unclear and the workload was negative.,Negative
+FB-0032,Tasks were explained clearly and the workload was manageable.,Positive
+FB-0220,The onboarding process was unmanageable and poorly explained.,Negative
+FB-0251,The team discussed the project plan on last week.,Neutral
+FB-0253,The mentor met with me Monday to discuss my tasks.,Neutral
+FB-0184,The mentor was disorganized and I could not get help when I needed it.,Negative
+FB-0022,The mentor was positive and helped me whenever I needed support.,Positive
+FB-0113,The mentor was welcoming and helped me whenever I needed support.,Positive
+FB-0304,The internship schedule was flexible.,Neutral
+FB-0172,Deadlines were unrealistic and the work felt confusing.,Negative
+FB-0211,My questions were ignored and I felt unfair.,Negative
+FB-0267,The internship schedule was weekly.,Neutral
+FB-0256,I worked on testing software during this week of the internship.,Neutral
+FB-0357,The training session lasted 1 hours.,Neutral
+FB-0049,My questions were answered quickly and I felt valuable.,Positive
+FB-0164,My questions were ignored and I felt inadequate.,Negative
+FB-0015,The tools and resources were helpful and easy to use.,Positive
+FB-0341,I used a project tracker to complete the assigned task.,Neutral
+FB-0315,The feedback meeting was scheduled for Friday.,Neutral
+FB-0016,I had a positive experience working with this organization.,Positive
+FB-0006,I enjoyed the training sessions and learned many useful skills.,Positive
+FB-0277,The work arrangement was hybrid.,Neutral
+FB-0306,The work arrangement was unchanged.,Neutral
+FB-0104,The mentor was welcoming and helped me whenever I needed support.,Positive
+FB-0047,I had a valuable experience working with this organization.,Positive
+FB-0223,The team communication was unfair and important information was missing.,Negative
+FB-0150,The onboarding process was unhelpful and poorly explained.,Negative
+FB-0035,I received constructive feedback that helped me improve.,Positive
+FB-0025,I benefited from the training sessions and learned many useful skills.,Positive
+FB-0068,My questions were answered quickly and I felt clear.,Positive
+FB-0153,The onboarding process was unhelpful and poorly explained.,Negative
+FB-0146,The onboarding process was inadequate and poorly explained.,Negative
+FB-0162,The internship experience was frustrating; I felt unsupported.,Negative
+FB-0246,The internship schedule was weekly.,Neutral
+FB-0037,My questions were answered quickly and I felt excellent.,Positive
+FB-0213,My questions were ignored and I felt negative.,Negative
+FB-0133,The team communication was frustrating and important information was missing.,Negative
+FB-0064,My questions were answered quickly and I felt valuable.,Positive
+FB-0158,My questions were ignored and I felt poor.,Negative
+FB-0107,The internship experience was valuable; I felt welcomed by the team.,Positive
+FB-0053,The onboarding process was welcoming and well organized.,Positive
+FB-0202,The internship experience was negative; I felt unsupported.,Negative
+FB-0233,The onboarding process was poor and poorly explained.,Negative
+FB-0138,The onboarding process was unmanageable and poorly explained.,Negative
+FB-0078,My questions were answered quickly and I felt helpful.,Positive
+FB-0157,The team communication was poor and important information was missing.,Negative
+FB-0018,The tools and resources were positive and easy to use.,Positive
+FB-0326,I submitted 4 tasks and received a review.,Neutral
+FB-0344,The team discussed the project plan on last week.,Neutral
+FB-0142,The team communication was disorganized and important information was missing.,Negative
+FB-0116,Tasks were explained clearly and the workload was excellent.,Positive
+FB-0177,The onboarding process was poor and poorly explained.,Negative
+FB-0285,My assigned task involved documentation.,Neutral
+FB-0026,The onboarding process was manageable and well organized.,Positive
+FB-0274,The training session lasted 6 hours.,Neutral
+FB-0147,The team communication was disorganized and important information was missing.,Negative
+FB-0320,The feedback meeting was scheduled for Thursday.,Neutral
+FB-0070,The onboarding process was excellent and well organized.,Positive
+FB-0305,I worked on documentation during this week of the internship.,Neutral
+FB-0328,The work arrangement was office-based.,Neutral
+FB-0034,The tools and resources were positive and easy to use.,Positive
+FB-0243,The internship schedule was unchanged.,Neutral
+FB-0185,The mentor was inadequate and I could not get help when I needed it.,Negative
+FB-0092,I had a helpful experience working with this organization.,Positive
+FB-0097,Tasks were explained clearly and the workload was supportive.,Positive
+FB-0098,I liked the training sessions and learned many useful skills.,Positive
+FB-0186,The team communication was negative and important information was missing.,Negative
+FB-0242,I worked on testing software during this week of the internship.,Neutral
+FB-0332,I submitted 6 tasks and received a review.,Neutral
+FB-0302,My assigned task involved a design mockup.,Neutral
+FB-0129,The internship experience was unmanageable; I felt unsupported.,Negative
+FB-0200,The onboarding process was stressful and poorly explained.,Negative
+FB-0062,The team was valuable and communication was clear.,Positive
+FB-0350,My assigned task involved a research task.,Neutral
+FB-0130,The internship experience was frustrating; I felt unsupported.,Negative
+FB-0283,I worked on a presentation during this week of the internship.,Neutral
+FB-0100,The tools and resources were constructive and easy to use.,Positive
+FB-0077,The team was constructive and communication was clear.,Positive
